@@ -1,0 +1,54 @@
+.details-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+/* IMAGE CONTAINER — CONTROLS SIZE */
+.details-image {
+  width: 280px;
+  height: 280px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+/* IMAGE — NEVER GOES BIG */
+.details-image img {
+  max-width: 50%;
+  max-height: 50%;
+  object-fit: contain;
+}
+
+/* TEXT AREA */
+.details-content {
+  flex: 1;
+}
+
+.details-content h2 {
+  margin-bottom: 8px;
+}
+
+.details-price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #007bff;
+  margin: 10px 0;
+}
+
+.description {
+  line-height: 1.6;
+}
+.bannerbox img {
+  width: 100%;
+  
+}
